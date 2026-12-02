@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAD L4: ERD to Class Diagram</title>
+<style>
+:root{--navy:#073b73;--dark:#10243e;--blue:#1769aa;--gold:#ffc629;--teal:#078b83;--green:#21834a;--red:#c63d4f;--ink:#1e2938;--muted:#64748b;--line:#d7e0eb;--bg:#f3f7fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Arial,sans-serif}button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:5;background:var(--dark);color:white;padding:12px 3%;display:flex;gap:14px;align-items:center;flex-wrap:wrap;box-shadow:0 4px 15px #10243e33}.brand{font-weight:800;white-space:nowrap}.brand span{color:var(--gold)}nav{display:flex;gap:5px;flex:1;flex-wrap:wrap}nav button{border:1px solid #526985;background:transparent;color:#e7f0fa;border-radius:99px;padding:6px 10px;font-size:.82rem}nav button.active,nav button:hover{background:var(--gold);color:var(--dark);font-weight:bold;border-color:var(--gold)}
+.progress{height:5px;background:#dce6f2}.progress i{display:block;height:100%;width:12.5%;background:var(--gold);transition:width .4s}
+main{max-width:1150px;margin:auto;padding:25px 18px 100px}section{display:none;animation:appear .4s}section.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;color:var(--navy);margin:10px 0}h2{color:var(--navy);margin:0 0 10px}h3{color:var(--navy)}p{margin:8px 0}.lead{font-size:1.12rem;color:var(--muted);max-width:850px}.tag{display:inline-block;background:var(--navy);color:white;padding:4px 12px;border-radius:99px;font-size:.78rem;font-weight:800}.tag.gold{background:var(--gold);color:var(--dark)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin:15px 0;box-shadow:0 7px 22px #12345a0b}.accent{border-top:6px solid var(--gold)}.callout{background:#fff4cf;border-left:6px solid var(--gold);border-radius:10px;padding:13px 16px;margin:12px 0}.key{background:#eaf3fc;border-left:6px solid var(--blue);border-radius:10px;padding:13px 16px;margin:12px 0}.good{background:#e8f6ed;border-left:5px solid var(--green);padding:12px;border-radius:10px}.warn{background:#fff0f1;border-left:5px solid var(--red);padding:12px;border-radius:10px}
+.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--navy);color:white;font-weight:700;margin:4px 5px 4px 0;box-shadow:0 3px 0 #041f3d}.btn.gold{background:var(--gold);color:var(--dark);box-shadow:0 3px 0 #c38b00}.btn.light{background:#edf4fb;color:var(--navy);border:1px solid #b8cce1;box-shadow:none}
+.flow{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:18px 0}.node{padding:13px 16px;border:2px solid var(--blue);border-radius:12px;background:#eaf3fc;text-align:center;font-weight:800;min-width:125px}.arrow{font-size:1.8rem;color:var(--gold);font-weight:900;animation:nudge 1.2s infinite}@keyframes nudge{50%{transform:translateX(6px)}}
+.diagram{overflow-x:auto;background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:10px}.entity{fill:#eaf3fc;stroke:#1769aa;stroke-width:2.5}.eh{fill:#1769aa}.et{font:bold 16px Arial;fill:white}.at{font:14px Arial;fill:#1e2938}.cb{fill:white;stroke:#078b83;stroke-width:2.5}.ch{fill:#078b83}.ct{font:bold 16px Arial;fill:white}.tx{font:14px Arial;fill:#1e2938}.ln{stroke:#078b83;stroke-width:1.5}.rel{stroke:#7352b7;stroke-width:2.5;fill:none}.rt{font:bold 13px Arial;fill:#7352b7}.pulse{animation:pulse 2s infinite}@keyframes pulse{50%{filter:drop-shadow(0 0 8px #ffc629)}}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}th{background:var(--navy);color:white}tr:nth-child(even){background:#f6f9fd}.reveal{display:none;background:#e8f6ed;border:1px solid #b9e2c5;border-radius:10px;padding:12px;margin-top:9px}.reveal.show{display:block;animation:appear .3s}.quizq{background:white;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}.quizq label{display:block;margin:8px 0}.feedback{font-weight:bold}.small{font-size:.88rem;color:var(--muted)}
+footer{position:fixed;bottom:0;left:0;right:0;background:var(--dark);color:white;display:flex;align-items:center;gap:12px;padding:9px 3%;z-index:6;box-shadow:0 -4px 15px #10243e33}.where{flex:1}footer b{color:var(--gold)}
+@media(max-width:760px){.grid,.grid3{grid-template-columns:1fr}header{position:relative}footer{position:sticky}.flow{gap:5px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Interactive workshop enhancements */
+.step{display:flex;gap:10px;align-items:flex-start;margin:12px 0}
+.step .tag{flex:0 0 auto}
+#detectiveGame .quizq,#matchGame .quizq{margin:9px 0}
+#matchGame select{width:100%;padding:9px;border:1px solid #aebed0;border-radius:8px;background:white}
+#bookPreview .empty{color:#8996a5;font-style:italic}
+.mission-done{color:var(--green);font-weight:800}
+
+</style></head><body>
+<header><div class="brand">SAD L4 <span>✦</span> MODEL-BUILDERS LAB</div><nav>
+<button class="active" data-n="0">Start</button><button data-n="1">1. Big idea</button><button data-n="2">2. ERD</button><button data-n="3">3. Class diagram</button><button data-n="4">4. Connect</button><button data-n="5">5. Worked example</button><button data-n="6">6. Practice</button><button data-n="7">7. Exit quiz</button><button data-n="8">8. Workshop lab</button>
+</nav></header><div class="progress"><i id="bar"></i></div>
+<main>
+<section class="active"><span class="tag">INTERACTIVE TUTORIAL · NCV SYSTEMS ANALYSIS & DESIGN LEVEL 4</span><h1>From ERD to Class Diagram</h1><p class="lead">Two diagrams. One system. Understand how a database-focused model connects to an object-oriented model — without mixing them up.</p>
+<div class="grid"><div class="card accent"><h2>🎯 Your mission</h2><ul><li>Explain what an ERD and a class diagram are used for.</li><li>Recognise their similarities and differences.</li><li>Convert a simple college registration ERD into classes, attributes and associations.</li><li>Read multiplicity such as 1, 0..* and 1..*.</li></ul></div><div class="card"><h2>🧠 The simple analogy</h2><p>An <b>ERD</b> is the filing plan for college information: what data must be stored and how records connect.</p><p>A <b>class diagram</b> is the design of software objects: what each object knows (attributes) and what it can do (operations).</p><div class="callout"><b>Memory hook:</b> ERD = data view. Class diagram = object structure and behaviour.</div></div></div>
+<div class="flow"><div class="node">College problem</div><div class="arrow">➜</div><div class="node">ERD<br>Data view</div><div class="arrow">➜</div><div class="node">Class diagram<br>Object view</div><div class="arrow">➜</div><div class="node">Software design</div></div>
+<div class="card"><h2>How to use this tutorial</h2><p>Use the top buttons or arrows below. Study the animated diagrams, open the answer reveals and complete the short challenges.</p><button class="btn gold" onclick="go(1)">Start learning →</button></div></section>
+
+<section><span class="tag">PART 1 · THE BIG IDEA</span><h1>Why do we need two diagrams?</h1><p class="lead">Imagine Sedibeng College wants an online student registration system.</p>
+<div class="card"><h2>The system must keep track of…</h2><div class="grid3"><div class="card"><div style="font-size:2rem">👩‍🎓</div><b>Students</b><p class="small">Student number, name, email</p></div><div class="card"><div style="font-size:2rem">📚</div><b>Subjects</b><p class="small">Subject code, subject name</p></div><div class="card"><div style="font-size:2rem">📝</div><b>Registrations</b><p class="small">Date registered, status</p></div></div><p>The software must also perform actions: register a student, cancel a registration, check available places and display a student's subjects.</div>
+<div class="grid"><div class="card"><h2>🗃 ERD asks…</h2><p>What information must be stored?</p><ul><li>Which entities exist?</li><li>What attributes describe them?</li><li>How are entities related?</li></ul><b class="tag">DATA-FOCUSED</b></div><div class="card"><h2>🧩 Class diagram asks…</h2><p>What objects make up the software?</p><ul><li>What classes are needed?</li><li>What attributes do objects hold?</li><li>What operations can they perform?</li><li>How do classes collaborate?</li></ul><b class="tag gold">OBJECT-FOCUSED</b></div></div>
+<div class="callout"><b>Key thought:</b> They can describe the same real-world system, but answer different design questions. One does not simply replace the other.</div></section>
+
+<section><span class="tag">PART 2 · ENTITY RELATIONSHIP DIAGRAM</span><h1>Meet the ERD</h1><p class="lead">An Entity Relationship Diagram shows the data an organisation needs to store and the relationships between those data groups.</p>
+<div class="grid"><div class="card"><h2>Three building blocks</h2><p><b>1. Entity:</b> a thing about which we store data. Example: STUDENT.</p><p><b>2. Attribute:</b> a detail about an entity. Example: student_no, name, email.</p><p><b>3. Relationship:</b> how entities connect. Example: a student registers for a subject.</p><div class="key"><b>Primary key (PK):</b> uniquely identifies a record. <b>Foreign key (FK):</b> refers to a primary key in another table.</div></div>
+<div class="card"><h2>Example ERD · simplified Crow's Foot</h2><div class="diagram"><svg viewBox="0 0 620 300" aria-label="Student and Subject linked through Registration">
+<rect class="entity" x="18" y="35" width="170" height="180"/><rect class="eh" x="18" y="35" width="170" height="36"/><text class="et" x="103" y="59" text-anchor="middle">STUDENT</text><text class="at" x="34" y="98">PK student_no</text><text class="at" x="34" y="126">first_name</text><text class="at" x="34" y="151">surname</text><text class="at" x="34" y="176">email</text>
+<rect class="entity" x="430" y="35" width="170" height="180"/><rect class="eh" x="430" y="35" width="170" height="36"/><text class="et" x="515" y="59" text-anchor="middle">SUBJECT</text><text class="at" x="446" y="98">PK subject_code</text><text class="at" x="446" y="126">subject_name</text><text class="at" x="446" y="151">level</text><text class="at" x="446" y="176">credits</text>
+<rect class="entity pulse" x="225" y="205" width="170" height="88"/><rect class="eh" x="225" y="205" width="170" height="34"/><text class="et" x="310" y="228" text-anchor="middle">REGISTRATION</text><text class="at" x="239" y="260">PK registration_id</text><text class="at" x="239" y="281">date, status</text>
+<path class="rel" d="M103 215 L103 250 L225 250 M515 215 L515 250 L395 250"/><text class="rt" x="113" y="240">1</text><text class="rt" x="202" y="240">0..*</text><text class="rt" x="405" y="240">0..*</text><text class="rt" x="493" y="240">1</text><text class="rt" x="310" y="192" text-anchor="middle">links a student to a subject</text></svg></div><p class="small">One student may have zero or many registrations. Each registration belongs to one student and one subject.</p></div></div>
+<div class="card"><h2>Quick check</h2><p>Which one is an entity?</p><button class="btn light" onclick="feedback('erdcheck',false,'A student name is an attribute, not an entity.')">A student name</button><button class="btn light" onclick="feedback('erdcheck',true,'Correct! STUDENT is an entity. A name is one of its attributes.')">STUDENT</button><button class="btn light" onclick="feedback('erdcheck',false,'Register student is an action, not an entity.')">Register student</button><div id="erdcheck" class="reveal"></div></div></section>
+
+<section><span class="tag">PART 3 · UML CLASS DIAGRAM</span><h1>Meet the class diagram</h1><p class="lead">A UML class diagram shows the classes in a system, their attributes, operations and relationships.</p>
+<div class="grid"><div class="card"><h2>One class has three compartments</h2><div class="diagram"><svg viewBox="0 0 400 310"><rect class="cb pulse" x="70" y="20" width="260" height="260"/><rect class="ch" x="70" y="20" width="260" height="52"/><text class="ct" x="200" y="52" text-anchor="middle">Student</text><line class="ln" x1="70" y1="72" x2="330" y2="72"/><text class="tx" x="88" y="101">- studentNo: String</text><text class="tx" x="88" y="128">- name: String</text><text class="tx" x="88" y="155">- email: String</text><line class="ln" x1="70" y1="174" x2="330" y2="174"/><text class="tx" x="88" y="205">+ register(): void</text><text class="tx" x="88" y="232">+ viewSubjects(): List</text><text class="tx" x="88" y="259">+ updateDetails(): void</text></svg></div><p class="small">Top = class name. Middle = attributes. Bottom = operations/methods.</p></div>
+<div class="card"><h2>What do the symbols mean?</h2><table><tr><th>Symbol</th><th>Meaning</th></tr><tr><td><b>+</b></td><td>Public — accessible from outside the class.</td></tr><tr><td><b>−</b></td><td>Private — intended for use inside the class.</td></tr><tr><td><b>attribute: Type</b></td><td>Example: name: String.</td></tr><tr><td><b>method()</b></td><td>An operation the object can perform.</td></tr></table><div class="callout">A class is like a blueprint. <b>Student</b> is a class; a particular student's software object is an instance of that class.</div></div></div>
+<div class="card"><h2>Common class relationships</h2><div class="grid3"><div><b>Association</b><p class="small">A normal connection. Student registers for Subject.</p><span class="tag">——</span></div><div><b>Inheritance</b><p class="small">One class inherits from another. Lecturer is a Person.</p><span class="tag">──▷</span></div><div><b>Composition / aggregation</b><p class="small">Whole-part relationships. Strong ownership / weaker grouping.</p><span class="tag">◆ / ◇</span></div></div></div></section>
+
+<section><span class="tag">PART 4 · CONNECT THE DIAGRAMS</span><h1>How do they relate?</h1><p class="lead">The same concept can appear in both diagrams, but it is represented according to the purpose of each model.</p>
+<div class="card"><h2>Watch the transformation</h2><div class="flow"><div class="node">ERD entity<br><b>STUDENT</b></div><div class="arrow">⟶</div><div class="node" style="border-color:var(--teal)">UML class<br><b>Student</b></div></div>
+<div class="grid"><div class="diagram"><h3 style="text-align:center">ERD view</h3><svg viewBox="0 0 300 190"><rect class="entity" x="45" y="18" width="210" height="155"/><rect class="eh" x="45" y="18" width="210" height="38"/><text class="et" x="150" y="43" text-anchor="middle">STUDENT</text><text class="at" x="65" y="82">PK student_no</text><text class="at" x="65" y="110">name</text><text class="at" x="65" y="138">email</text></svg><p class="small">Stores data fields for a student record.</p></div>
+<div class="diagram"><h3 style="text-align:center">Class diagram view</h3><svg viewBox="0 0 300 240"><rect class="cb" x="35" y="10" width="230" height="220"/><rect class="ch" x="35" y="10" width="230" height="38"/><text class="ct" x="150" y="35" text-anchor="middle">Student</text><text class="tx" x="52" y="78">- studentNo: String</text><text class="tx" x="52" y="106">- name: String</text><text class="tx" x="52" y="134">- email: String</text><line class="ln" x1="35" y1="151" x2="265" y2="151"/><text class="tx" x="52" y="181">+ register(): void</text><text class="tx" x="52" y="207">+ viewSubjects(): List</text></svg><p class="small">Describes data and behaviour of a Student object.</p></div></div>
+<div class="good"><b>Notice:</b> The ERD has attributes. The class diagram also has attributes, but adds operations. The ERD primary key may become an identifying attribute in the class. In object-oriented design, identity can also be managed differently by the application.</div></div>
+<div class="card"><h2>Side-by-side comparison</h2><table><tr><th>ERD</th><th>Class diagram</th></tr><tr><td>Entity</td><td>Class</td></tr><tr><td>Attribute</td><td>Attribute / property</td></tr><tr><td>Relationship</td><td>Association or another UML relationship</td></tr><tr><td>Primary key / foreign key</td><td>Identity and association references; not always shown as database keys</td></tr><tr><td>Focuses on stored data</td><td>Focuses on object structure and behaviour</td></tr><tr><td>Does not normally show methods</td><td>Can show methods / operations</td></tr></table></div>
+<div class="warn"><b>Exam warning:</b> Do not say an ERD and class diagram are exactly the same. They share concepts, but have different notation and purposes.</div></section>
+
+<section><span class="tag">PART 5 · WORKED EXAMPLE</span><h1>Convert a college registration model</h1><p class="lead">Let's work through the Student–Registration–Subject example in a logical order.</p>
+<div class="card"><div class="step"><b class="tag gold">STEP 1</b><div><h3>Identify the ERD entities</h3><p>STUDENT, REGISTRATION and SUBJECT are candidates for classes because the software needs to represent them.</p></div></div><div class="step"><b class="tag gold">STEP 2</b><div><h3>Carry across the attributes</h3><p>Move meaningful data attributes into the matching class. Keep data types clear.</p></div></div><div class="step"><b class="tag gold">STEP 3</b><div><h3>Add operations from requirements</h3><p>Examples: <code>register()</code>, <code>cancel()</code>, <code>checkAvailability()</code>. These are not copied from ERD attributes; they come from what the system must do.</p></div></div><div class="step"><b class="tag gold">STEP 4</b><div><h3>Show associations and multiplicity</h3><p>One Student can be linked to many Registration objects. One Subject can be linked to many Registration objects. Each Registration links to one Student and one Subject.</p></div></div></div>
+<div class="card"><h2>Simplified UML class diagram</h2><div class="diagram"><svg viewBox="0 0 850 360">
+<rect class="cb" x="15" y="45" width="230" height="250"/><rect class="ch" x="15" y="45" width="230" height="42"/><text class="ct" x="130" y="72" text-anchor="middle">Student</text><text class="tx" x="32" y="117">- studentNo: String</text><text class="tx" x="32" y="145">- name: String</text><text class="tx" x="32" y="173">- email: String</text><line class="ln" x1="15" y1="192" x2="245" y2="192"/><text class="tx" x="32" y="225">+ register(): void</text><text class="tx" x="32" y="253">+ viewSubjects(): List</text>
+<rect class="cb" x="310" y="45" width="230" height="250"/><rect class="ch" x="310" y="45" width="230" height="42"/><text class="ct" x="425" y="72" text-anchor="middle">Registration</text><text class="tx" x="327" y="117">- registrationId: int</text><text class="tx" x="327" y="145">- date: Date</text><text class="tx" x="327" y="173">- status: String</text><line class="ln" x1="310" y1="192" x2="540" y2="192"/><text class="tx" x="327" y="225">+ cancel(): void</text><text class="tx" x="327" y="253">+ confirm(): void</text>
+<rect class="cb" x="605" y="45" width="230" height="250"/><rect class="ch" x="605" y="45" width="230" height="42"/><text class="ct" x="720" y="72" text-anchor="middle">Subject</text><text class="tx" x="622" y="117">- subjectCode: String</text><text class="tx" x="622" y="145">- subjectName: String</text><text class="tx" x="622" y="173">- level: int</text><line class="ln" x1="605" y1="192" x2="835" y2="192"/><text class="tx" x="622" y="225">+ checkAvailability(): bool</text>
+<path class="rel" d="M245 170 L310 170 M540 170 L605 170"/><text class="rt" x="252" y="158">1</text><text class="rt" x="285" y="158">0..*</text><text class="rt" x="548" y="158">0..*</text><text class="rt" x="583" y="158">1</text><text class="rt" x="425" y="333" text-anchor="middle">Each Registration is linked to one Student and one Subject</text></svg></div><p class="small">This is a simplified teaching model. Multiplicity is written near the end of the association line to show how many instances may participate.</p></div>
+<div class="card"><h2>Multiplicity made simple</h2><table><tr><th>Notation</th><th>Meaning</th><th>Example</th></tr><tr><td><b>1</b></td><td>Exactly one</td><td>Each Registration belongs to one Student.</td></tr><tr><td><b>0..*</b></td><td>Zero or many</td><td>A Student may have no registrations or many.</td></tr><tr><td><b>1..*</b></td><td>One or many</td><td>At least one, possibly more.</td></tr><tr><td><b>0..1</b></td><td>Zero or one</td><td>An optional link to one object.</td></tr></table></div></section>
+
+<section><span class="tag">PART 6 · YOUR TURN</span><h1>Model-builder challenge</h1><p class="lead">A college library system stores members, books and loans. Decide which diagram element each item belongs to.</p>
+<div class="card"><h2>Activity A · Sort the items</h2><div id="sort"></div><button class="btn gold" onclick="checkSort()">Check my answers</button><span id="sortscore" class="feedback"></span></div>
+<div class="card"><h2>Activity B · What should be added to the class diagram?</h2><p>ERD entity BOOK has attributes bookCode, title and author. The library system must allow a librarian to mark a book as unavailable.</p><label><input type="radio" name="method" value="yes"> Add an operation such as <code>markUnavailable()</code>.</label><br><label><input type="radio" name="method" value="no"> Add an attribute called <code>markUnavailable</code>.</label><br><button class="btn" onclick="checkMethod()">Submit</button><div id="methodfb" class="reveal"></div></div>
+<div class="card"><h2>Activity C · Explain the connection</h2><p>Complete in your own words: <b>An ERD entity can become a class because…</b></p><input id="own" style="width:min(100%,650px);padding:10px;border:1px solid #9db1c7;border-radius:8px" placeholder="Type your explanation"><button class="btn light" onclick="document.getElementById('ownfb').classList.add('show')">Show a sample answer</button><div id="ownfb" class="reveal">An entity represents something about which the system stores information. A class can represent that thing as an object with attributes and operations.</div></div></section>
+
+<section><span class="tag">PART 7 · EXIT TICKET</span><h1>Are you ready for the exam?</h1><p class="lead">Answer these questions without looking back. Then check your understanding.</p><div id="quiz"></div><button class="btn gold" onclick="grade()">Mark my answers</button><div id="result" class="card" style="display:none"></div>
+<div class="card"><h2>Final memory hook</h2><div class="grid"><div class="good"><h3>ERD</h3><b>Entity · Attribute · Relationship</b><p>Think: What data must be stored?</p></div><div class="good"><h3>Class diagram</h3><b>Class · Attribute · Operation · Association</b><p>Think: What objects make up the software and what can they do?</p></div></div><div class="callout"><b>Exam tip:</b> When asked to compare them, state a similarity and at least two differences. Similarity: both can show attributes and relationships. Difference: an ERD models data; a class diagram models classes, attributes, operations and object relationships.</div></div></section>
+
+<section>
+<span class="tag gold">BONUS · HANDS-ON MODEL-BUILDERS LAB</span>
+<h1>Workshop lab: You are the system designer</h1>
+<p class="lead">This is where you stop only reading diagrams and start making modelling decisions. Complete the four mini-challenges and earn your Model Builder score.</p>
+
+<div class="grid">
+ <div class="card accent">
+  <h2>🏁 Your mission board</h2>
+  <p>Complete each activity. Your progress is counted as you go.</p>
+  <div class="flow" style="justify-content:flex-start">
+   <div class="node">Spot it</div><div class="arrow">➜</div><div class="node">Convert it</div><div class="arrow">➜</div><div class="node">Build it</div><div class="arrow">➜</div><div class="node">Connect it</div>
+  </div>
+  <p><b id="labProgress">0 / 4 missions completed</b></p>
+  <div style="height:12px;background:#e4ebf3;border-radius:99px;overflow:hidden"><div id="labBar" style="height:100%;width:0;background:var(--teal);transition:width .35s"></div></div>
+  <p class="small">Your score is based on correct answers, not speed.</p>
+ </div>
+ <div class="card">
+  <h2>👩‍🏫 Lecturer / presenter mode</h2>
+  <p>Use these prompts to turn the tutorial into a class discussion.</p>
+  <button class="btn light" onclick="document.getElementById('teacherPrompt').classList.toggle('show')">Show teaching prompts</button>
+  <div id="teacherPrompt" class="reveal">
+   <b>Ask the class:</b>
+   <ul><li>Which words in a scenario suggest a thing the system stores information about?</li><li>Which words describe information about that thing?</li><li>Which words describe an action the system must perform?</li><li>Why would an operation not normally appear as an ERD attribute?</li></ul>
+   <b>Teaching tip:</b> Ask learners to explain their reason before revealing the answer. Let them disagree respectfully, then return to the scenario evidence.
+  </div>
+ </div>
+</div>
+
+<div class="card">
+ <h2>Mission 1 · Entity detective 🔎</h2>
+ <p>Read each statement from a college library system. Decide whether the highlighted item is an <b>entity</b>, an <b>attribute</b> or an <b>operation</b>.</p>
+ <div id="detectiveGame"></div>
+ <button class="btn gold" onclick="checkDetective()">Check my detective answers</button>
+ <span id="detectiveScore" class="feedback"></span>
+ <div id="detectiveFeedback" class="reveal"></div>
+</div>
+
+<div class="card">
+ <h2>Mission 2 · Match the ERD to the class diagram 🔁</h2>
+ <p>Match each ERD element to its most suitable class-diagram equivalent. Think about the purpose of each item.</p>
+ <div id="matchGame" class="grid"></div>
+ <button class="btn gold" onclick="checkMatch()">Lock in my matches</button>
+ <span id="matchScore" class="feedback"></span>
+ <div id="matchFeedback" class="reveal"></div>
+</div>
+
+<div class="card">
+ <h2>Mission 3 · Build your own UML class 🧱</h2>
+ <p>Choose the attributes and operations for a <b>Book</b> class. The class diagram preview updates as you select items.</p>
+ <div class="grid">
+  <div>
+   <h3>Choose attributes</h3>
+   <label><input type="checkbox" class="bookAttr" value="bookCode: String" checked> bookCode: String</label><br>
+   <label><input type="checkbox" class="bookAttr" value="title: String" checked> title: String</label><br>
+   <label><input type="checkbox" class="bookAttr" value="author: String"> author: String</label><br>
+   <label><input type="checkbox" class="bookAttr" value="available: Boolean"> available: Boolean</label>
+   <h3>Choose operations</h3>
+   <label><input type="checkbox" class="bookOp" value="borrow(): void"> borrow(): void</label><br>
+   <label><input type="checkbox" class="bookOp" value="returnBook(): void"> returnBook(): void</label><br>
+   <label><input type="checkbox" class="bookOp" value="markUnavailable(): void"> markUnavailable(): void</label>
+   <p><button class="btn light" onclick="resetBook()">Reset class</button></p>
+  </div>
+  <div class="diagram" style="align-self:start">
+   <h3 style="text-align:center">Live class diagram preview</h3>
+   <div id="bookPreview" style="border:2px solid var(--teal);border-radius:5px;background:white;max-width:370px;margin:auto;overflow:hidden">
+    <div style="background:var(--teal);color:white;text-align:center;padding:10px;font-weight:bold">Book</div>
+    <div id="bookAttrs" style="padding:12px;min-height:70px"></div>
+    <div style="border-top:1px solid var(--teal);padding:12px;min-height:65px" id="bookOps"></div>
+   </div>
+   <p class="small">Top = class name · middle = attributes · bottom = operations</p>
+  </div>
+ </div>
+ <button class="btn gold" onclick="checkBook()">Check my Book class</button>
+ <span id="bookScore" class="feedback"></span>
+ <div id="bookFeedback" class="reveal"></div>
+</div>
+
+<div class="card">
+ <h2>Mission 4 · Multiplicity simulator 🔗</h2>
+ <p>Change the values to explore how the relationship reads. Then answer the challenge below.</p>
+ <div class="grid">
+  <div>
+   <label><b>At the Student end, how many students can one Registration have?</b></label>
+   <select id="studentMult" onchange="updateMultiplicity()" style="padding:9px;width:100%;margin:6px 0">
+    <option value="1">1 – exactly one</option><option value="0..1">0..1 – zero or one</option><option value="0..*">0..* – zero or many</option>
+   </select>
+   <label><b>At the Registration end, how many registrations can one Student have?</b></label>
+   <select id="registrationMult" onchange="updateMultiplicity()" style="padding:9px;width:100%;margin:6px 0">
+    <option value="0..*" selected>0..* – zero or many</option><option value="1">1 – exactly one</option><option value="1..*">1..* – one or many</option>
+   </select>
+  </div>
+  <div class="diagram" style="text-align:center">
+   <h3>Association preview</h3>
+   <div style="display:flex;align-items:center;justify-content:space-around;gap:6px;margin:25px 0">
+    <div class="node">Student</div><div style="flex:1;border-top:3px solid var(--purple);position:relative"><span id="multLeft" style="position:absolute;top:-28px;left:0;color:var(--purple);font-weight:bold">1</span><span id="multRight" style="position:absolute;top:-28px;right:0;color:var(--purple);font-weight:bold">0..*</span></div><div class="node">Registration</div>
+   </div>
+   <p id="multSentence" class="good">One Student can have zero or many Registration records.</p>
+  </div>
+ </div>
+ <div class="callout"><b>Remember:</b> Read multiplicity from the perspective of one instance at the opposite end of the association. The number written near a class tells how many instances of that class may be linked to one instance at the other end.</div>
+ <p><b>Challenge:</b> In this model, can a Registration exist without a Student?</p>
+ <label><input type="radio" name="regStudent" value="yes"> Yes</label>
+ <label><input type="radio" name="regStudent" value="no"> No</label><br>
+ <button class="btn gold" onclick="checkMultiplicity()">Check answer</button>
+ <span id="multFeedback" class="feedback"></span>
+</div>
+
+<div class="card accent">
+ <h2>🏆 Mission complete</h2>
+ <p>When you have finished all four missions, write one sentence explaining the most important difference between an ERD and a class diagram.</p>
+ <textarea id="reflection" rows="3" placeholder="My explanation..."></textarea>
+ <button class="btn gold" onclick="finishLab()">Submit my reflection</button>
+ <div id="finishFeedback" class="reveal"></div>
+</div>
+</section>
+
+</main>
+<footer><button class="btn light" onclick="go(current-1)">← Back</button><div class="where">Section <b id="count">1 / 8</b> · <span id="title">Start</span></div><button class="btn gold" onclick="go(current+1)">Next →</button></footer>
+<script>
+const names=["Start","The big idea","ERD","Class diagram","Connect","Worked example","Practice","Exit quiz","Workshop lab"];let current=0;
+function go(n){if(n<0||n>8)return;current=n;document.querySelectorAll("main section").forEach((s,i)=>s.classList.toggle("active",i===n));document.querySelectorAll("nav button").forEach((b,i)=>b.classList.toggle("active",i===n));document.getElementById("count").textContent=(n+1)+" / 9";document.getElementById("title").textContent=names[n];document.getElementById("bar").style.width=((n+1)/9*100)+"%";window.scrollTo({top:0,behavior:"smooth"});}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>go(+b.dataset.n));
+function feedback(id,ok,msg){let e=document.getElementById(id);e.classList.add("show");e.textContent=(ok?"✓ ":"✗ ")+msg;}
+const items=[["STUDENT","Entity / class","An entity is a thing about which data is stored; it can be a class candidate."],["memberName","Attribute","A member name describes a member."],["borrowBook()","Operation","The brackets show an action/method."],["0..*","Multiplicity","It means zero or many."],["LOAN","Entity / class","A loan is a real-world concept the system needs to represent."]];
+document.getElementById("sort").innerHTML=items.map((x,i)=>`<div class="quizq"><b>${i+1}. ${x[0]}</b><select id="s${i}" style="padding:8px;margin-left:8px"><option value="">Choose…</option><option>Entity / class</option><option>Attribute</option><option>Operation</option><option>Multiplicity</option></select><div id="sf${i}" class="small"></div></div>`).join("");
+function checkSort(){let n=0;items.forEach((x,i)=>{let v=document.getElementById("s"+i).value,ok=v===x[1];if(ok)n++;let f=document.getElementById("sf"+i);f.textContent=(ok?"✓ Correct. ":"Review. ")+x[2];f.style.color=ok?"var(--green)":"var(--red)"});document.getElementById("sortscore").textContent=` Score: ${n}/${items.length}`;}
+function checkMethod(){let v=document.querySelector('input[name="method"]:checked');let e=document.getElementById("methodfb");e.classList.add("show");e.textContent=v&&v.value==="yes"?"Correct! markUnavailable() describes behaviour, so it belongs in the operations compartment.":"Not quite. The system must perform an action. Put markUnavailable() in the operations compartment.";}
+const qs=[["What is the main purpose of an ERD?",["Show the user interface","Model data and relationships","List program instructions"],1,"An ERD models entities, attributes and relationships."],["Which item is normally found in a class diagram but not an ERD?",["Attributes","Operations / methods","A name"],1,"Class diagrams can show operations that describe behaviour."],["STUDENT in an ERD is most likely represented as what in a class diagram?",["Student class","register() operation","String data type"],0,"An entity is often a candidate for a class."],["What does 1..* mean?",["Zero or one","Exactly one","One or many"],2,"1..* means at least one, with no stated upper limit."],["Which statement is correct?",["ERDs and class diagrams are identical","A class diagram can include behaviour","An ERD must show methods"],1,"A class diagram can include operations; ERDs focus on data."]];
+document.getElementById("quiz").innerHTML=qs.map((q,i)=>`<div class="quizq"><b>${i+1}. ${q[0]}</b>${q[1].map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${o}</label>`).join("")}<div id="qf${i}" class="small"></div></div>`).join("");
+function grade(){let score=0;qs.forEach((q,i)=>{let v=document.querySelector(`input[name="q${i}"]:checked`),ok=v&&+v.value===q[2];if(ok)score++;let f=document.getElementById("qf"+i);f.textContent=(ok?"✓ Correct. ":"✗ ")+q[3];f.style.color=ok?"var(--green)":"var(--red)"});let r=document.getElementById("result");r.style.display="block";r.innerHTML=`<h2>Your result: ${score} / ${qs.length}</h2><p>${score===5?"Excellent work, Model Builder!":score>=3?"Good progress. Review the feedback and try again.":"Keep practising. Revisit the ERD and class diagram sections, then retry."}</p>`;r.scrollIntoView({behavior:"smooth",block:"center"});}
+
+// ===== Hands-on workshop lab =====
+const detectiveItems = [
+ {text:"The college stores information about each LIBRARY MEMBER.",item:"LIBRARY MEMBER",answer:"Entity",why:"A member is a thing/person the system stores information about."},
+ {text:"Every member has a MEMBERSHIP NUMBER.",item:"MEMBERSHIP NUMBER",answer:"Attribute",why:"A membership number describes or identifies a member."},
+ {text:"The system must allow the librarian to ISSUE BOOK.",item:"ISSUE BOOK",answer:"Operation",why:"Issuing a book is an action the software performs."},
+ {text:"The system stores the BOOK TITLE.",item:"BOOK TITLE",answer:"Attribute",why:"The title is a detail describing a book."},
+ {text:"The system keeps track of each LOAN.",item:"LOAN",answer:"Entity",why:"A loan is a business concept about which the system stores data."}
+];
+document.getElementById("detectiveGame").innerHTML = detectiveItems.map((x,i)=>`
+ <div class="quizq"><b>${i+1}. ${x.text}</b><p>Classify: <b>${x.item}</b></p>
+ <label><input type="radio" name="det${i}" value="Entity"> Entity</label>
+ <label><input type="radio" name="det${i}" value="Attribute"> Attribute</label>
+ <label><input type="radio" name="det${i}" value="Operation"> Operation</label>
+ <div id="detfb${i}" class="small"></div></div>`).join("");
+
+const matchItems = [
+ {from:"ERD entity: STUDENT",to:"Student class",why:"An entity is often a candidate for a class."},
+ {from:"ERD attribute: surname",to:"surname: String",why:"An attribute can become a class property with a suitable data type."},
+ {from:"ERD relationship: Student registers for Subject",to:"Association between Student and Subject",why:"The connection is represented as an association in a class diagram."},
+ {from:"System requirement: cancel a registration",to:"cancel(): void",why:"A system action is represented as an operation/method."}
+];
+document.getElementById("matchGame").innerHTML = matchItems.map((x,i)=>`
+ <div class="quizq"><b>${i+1}. ${x.from}</b><select id="match${i}"><option value="">Choose the equivalent…</option>
+ <option>Student class</option><option>surname: String</option><option>Association between Student and Subject</option><option>cancel(): void</option></select><div id="matchfb${i}" class="small"></div></div>`).join("");
+
+function updateBookPreview(){
+ const attrs=[...document.querySelectorAll(".bookAttr:checked")].map(x=>x.value);
+ const ops=[...document.querySelectorAll(".bookOp:checked")].map(x=>x.value);
+ document.getElementById("bookAttrs").innerHTML=attrs.length?attrs.map(x=>`<div>− ${x}</div>`).join(""):'<span class="empty">No attributes selected</span>';
+ document.getElementById("bookOps").innerHTML=ops.length?ops.map(x=>`<div>+ ${x}</div>`).join(""):'<span class="empty">No operations selected</span>';
+}
+document.querySelectorAll(".bookAttr,.bookOp").forEach(x=>x.addEventListener("change",updateBookPreview));
+updateBookPreview();
+function resetBook(){document.querySelectorAll(".bookAttr,.bookOp").forEach(x=>x.checked=false);updateBookPreview();document.getElementById("bookScore").textContent="";document.getElementById("bookFeedback").classList.remove("show");}
+function checkDetective(){
+ let score=0,all=true;
+ detectiveItems.forEach((x,i)=>{const v=document.querySelector(`input[name="det${i}"]:checked`);const ok=v&&v.value===x.answer;if(ok)score++;else all=false;
+ const f=document.getElementById("detfb"+i);f.textContent=(ok?"✓ Correct. ":"Review. ")+x.why;f.style.color=ok?"var(--green)":"var(--red)";});
+ document.getElementById("detectiveScore").textContent=` ${score}/${detectiveItems.length}`;
+ const f=document.getElementById("detectiveFeedback");f.classList.add("show");f.textContent=all?"Mission 1 completed! Excellent detective work.":"Check the feedback and adjust your choices. You can try again.";
+ labDone[0]=all;updateLabProgress();
+}
+function checkMatch(){
+ let score=0,all=true;
+ matchItems.forEach((x,i)=>{const v=document.getElementById("match"+i).value;const ok=v===x.to;if(ok)score++;else all=false;
+ const f=document.getElementById("matchfb"+i);f.textContent=(ok?"✓ Correct. ":"Review. ")+x.why;f.style.color=ok?"var(--green)":"var(--red)";});
+ document.getElementById("matchScore").textContent=` ${score}/${matchItems.length}`;
+ const f=document.getElementById("matchFeedback");f.classList.add("show");f.textContent=all?"Mission 2 completed! You connected the two models.":"Some matches need another look. You can change your choices and check again.";
+ labDone[1]=all;updateLabProgress();
+}
+function checkBook(){
+ const attrs=[...document.querySelectorAll(".bookAttr:checked")].map(x=>x.value);
+ const ops=[...document.querySelectorAll(".bookOp:checked")].map(x=>x.value);
+ const goodAttrs=["bookCode: String","title: String","author: String","available: Boolean"].every(x=>attrs.includes(x));
+ const goodOps=["borrow(): void","returnBook(): void","markUnavailable(): void"].every(x=>ops.includes(x));
+ const ok=goodAttrs&&goodOps;
+ document.getElementById("bookScore").textContent=ok?"✓ Class complete":"Keep building";
+ const f=document.getElementById("bookFeedback");f.classList.add("show");
+ f.textContent=ok?"Mission 3 completed! Your class includes the selected data and behaviours.":"For this model, include the four listed attributes and the three operations. Check that attributes are in the middle compartment and operations in the bottom compartment.";
+ labDone[2]=ok;updateLabProgress();
+}
+function updateMultiplicity(){
+ const a=document.getElementById("studentMult").value,b=document.getElementById("registrationMult").value;
+ document.getElementById("multLeft").textContent=a;document.getElementById("multRight").textContent=b;
+ const phrase={"1":"exactly one","0..1":"zero or one","0..*":"zero or many","1..*":"one or many"};
+ document.getElementById("multSentence").textContent=`One Student can have ${phrase[b]} Registration records. Each Registration is linked to ${phrase[a]} Student(s).`;
+}
+updateMultiplicity();
+function checkMultiplicity(){
+ const v=document.querySelector('input[name="regStudent"]:checked');const ok=v&&v.value==="no";
+ const f=document.getElementById("multFeedback");f.textContent=ok?"✓ Correct. The multiplicity 1 at the Student end means every Registration is linked to exactly one Student.":"Not in this model. The Student end has multiplicity 1, so each Registration must be linked to exactly one Student.";
+ f.style.color=ok?"var(--green)":"var(--red)";labDone[3]=!!ok;updateLabProgress();
+}
+let labDone=[false,false,false,false];
+function updateLabProgress(){const n=labDone.filter(Boolean).length;document.getElementById("labProgress").textContent=`${n} / 4 missions completed`;document.getElementById("labBar").style.width=(n*25)+"%";}
+function finishLab(){
+ const v=document.getElementById("reflection").value.trim();const f=document.getElementById("finishFeedback");f.classList.add("show");
+ if(!v){f.textContent="Write your explanation first. Try to mention data versus object behaviour.";return;}
+ f.textContent="Reflection submitted. A strong answer explains that an ERD models stored data and its relationships, while a class diagram models software classes, their attributes, operations and associations.";
+}
+
+</script></body></html>
