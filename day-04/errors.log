@@ -1,0 +1,13 @@
+WATER BILLING SYSTEM - ERROR LOG
+========================================
+
+Line 211: Duplicate meter number - M001
+Line 212: One or more fields are missing
+Line 213: Negative meter reading
+Line 214: Current reading is below previous reading
+Line 215: Meter readings must be numeric
+Line 216: One or more fields are missing
+Line 217: Incorrect number of fields
+Line 218: Incorrect number of fields
+Line 219: One or more fields are missing
+Line 220: One or more fields are missing

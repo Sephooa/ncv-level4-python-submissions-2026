@@ -1,0 +1,1912 @@
+====================================================
+       COMMUNITY WATER BILLING REPORT
+====================================================
+
+HOUSEHOLD BILLING DETAILS
+----------------------------------------------------
+Meter Number: M001
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 3173 kL
+Current Reading: 3178 kL
+Consumption: 5 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M002
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3614 kL
+Current Reading: 3680 kL
+Consumption: 66 kL
+Category: HIGH
+Water Bill: R671.00
+----------------------------------------------------
+Meter Number: M003
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 894 kL
+Current Reading: 959 kL
+Consumption: 65 kL
+Category: HIGH
+Water Bill: R659.00
+----------------------------------------------------
+Meter Number: M004
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 1217 kL
+Current Reading: 1267 kL
+Consumption: 50 kL
+Category: MODERATE
+Water Bill: R479.00
+----------------------------------------------------
+Meter Number: M005
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1822 kL
+Current Reading: 1889 kL
+Consumption: 67 kL
+Category: HIGH
+Water Bill: R683.00
+----------------------------------------------------
+Meter Number: M006
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 1585 kL
+Current Reading: 1659 kL
+Consumption: 74 kL
+Category: HIGH
+Water Bill: R767.00
+----------------------------------------------------
+Meter Number: M007
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1007 kL
+Current Reading: 1083 kL
+Consumption: 76 kL
+Category: HIGH
+Water Bill: R791.00
+----------------------------------------------------
+Meter Number: M008
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1469 kL
+Current Reading: 1482 kL
+Consumption: 13 kL
+Category: LOW
+Water Bill: R59.50
+----------------------------------------------------
+Meter Number: M009
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1466 kL
+Current Reading: 1518 kL
+Consumption: 52 kL
+Category: HIGH
+Water Bill: R503.00
+----------------------------------------------------
+Meter Number: M010
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1740 kL
+Current Reading: 1774 kL
+Consumption: 34 kL
+Category: MODERATE
+Water Bill: R287.00
+----------------------------------------------------
+Meter Number: M011
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 3818 kL
+Current Reading: 3831 kL
+Consumption: 13 kL
+Category: LOW
+Water Bill: R59.50
+----------------------------------------------------
+Meter Number: M012
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3567 kL
+Current Reading: 3608 kL
+Consumption: 41 kL
+Category: MODERATE
+Water Bill: R371.00
+----------------------------------------------------
+Meter Number: M013
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 1674 kL
+Current Reading: 1676 kL
+Consumption: 2 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M014
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2731 kL
+Current Reading: 2810 kL
+Consumption: 79 kL
+Category: HIGH
+Water Bill: R827.00
+----------------------------------------------------
+Meter Number: M015
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1225 kL
+Current Reading: 1234 kL
+Consumption: 9 kL
+Category: LOW
+Water Bill: R25.50
+----------------------------------------------------
+Meter Number: M016
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 1229 kL
+Current Reading: 1243 kL
+Consumption: 14 kL
+Category: LOW
+Water Bill: R68.00
+----------------------------------------------------
+Meter Number: M017
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 2621 kL
+Current Reading: 2679 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M018
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1991 kL
+Current Reading: 2084 kL
+Consumption: 93 kL
+Category: HIGH
+Water Bill: R995.00
+----------------------------------------------------
+Meter Number: M019
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 701 kL
+Current Reading: 713 kL
+Consumption: 12 kL
+Category: LOW
+Water Bill: R51.00
+----------------------------------------------------
+Meter Number: M020
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 2097 kL
+Current Reading: 2099 kL
+Consumption: 2 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M021
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 806 kL
+Current Reading: 880 kL
+Consumption: 74 kL
+Category: HIGH
+Water Bill: R767.00
+----------------------------------------------------
+Meter Number: M022
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3381 kL
+Current Reading: 3435 kL
+Consumption: 54 kL
+Category: HIGH
+Water Bill: R527.00
+----------------------------------------------------
+Meter Number: M023
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3495 kL
+Current Reading: 3545 kL
+Consumption: 50 kL
+Category: MODERATE
+Water Bill: R479.00
+----------------------------------------------------
+Meter Number: M024
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2203 kL
+Current Reading: 2287 kL
+Consumption: 84 kL
+Category: HIGH
+Water Bill: R887.00
+----------------------------------------------------
+Meter Number: M025
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1624 kL
+Current Reading: 1697 kL
+Consumption: 73 kL
+Category: HIGH
+Water Bill: R755.00
+----------------------------------------------------
+Meter Number: M026
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2457 kL
+Current Reading: 2477 kL
+Consumption: 20 kL
+Category: LOW
+Water Bill: R119.00
+----------------------------------------------------
+Meter Number: M027
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3643 kL
+Current Reading: 3724 kL
+Consumption: 81 kL
+Category: HIGH
+Water Bill: R851.00
+----------------------------------------------------
+Meter Number: M028
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2064 kL
+Current Reading: 2093 kL
+Consumption: 29 kL
+Category: MODERATE
+Water Bill: R227.00
+----------------------------------------------------
+Meter Number: M029
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 3573 kL
+Current Reading: 3642 kL
+Consumption: 69 kL
+Category: HIGH
+Water Bill: R707.00
+----------------------------------------------------
+Meter Number: M030
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 2761 kL
+Current Reading: 2854 kL
+Consumption: 93 kL
+Category: HIGH
+Water Bill: R995.00
+----------------------------------------------------
+Meter Number: M031
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 841 kL
+Current Reading: 867 kL
+Consumption: 26 kL
+Category: MODERATE
+Water Bill: R191.00
+----------------------------------------------------
+Meter Number: M032
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 1998 kL
+Current Reading: 2022 kL
+Consumption: 24 kL
+Category: MODERATE
+Water Bill: R167.00
+----------------------------------------------------
+Meter Number: M033
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 967 kL
+Current Reading: 984 kL
+Consumption: 17 kL
+Category: LOW
+Water Bill: R93.50
+----------------------------------------------------
+Meter Number: M034
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2965 kL
+Current Reading: 3028 kL
+Consumption: 63 kL
+Category: HIGH
+Water Bill: R635.00
+----------------------------------------------------
+Meter Number: M035
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 828 kL
+Current Reading: 898 kL
+Consumption: 70 kL
+Category: HIGH
+Water Bill: R719.00
+----------------------------------------------------
+Meter Number: M036
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 3289 kL
+Current Reading: 3347 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M037
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 428 kL
+Current Reading: 486 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M038
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2365 kL
+Current Reading: 2441 kL
+Consumption: 76 kL
+Category: HIGH
+Water Bill: R791.00
+----------------------------------------------------
+Meter Number: M039
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 890 kL
+Current Reading: 956 kL
+Consumption: 66 kL
+Category: HIGH
+Water Bill: R671.00
+----------------------------------------------------
+Meter Number: M040
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 2366 kL
+Current Reading: 2430 kL
+Consumption: 64 kL
+Category: HIGH
+Water Bill: R647.00
+----------------------------------------------------
+Meter Number: M041
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2423 kL
+Current Reading: 2470 kL
+Consumption: 47 kL
+Category: MODERATE
+Water Bill: R443.00
+----------------------------------------------------
+Meter Number: M042
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2154 kL
+Current Reading: 2223 kL
+Consumption: 69 kL
+Category: HIGH
+Water Bill: R707.00
+----------------------------------------------------
+Meter Number: M043
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3947 kL
+Current Reading: 3970 kL
+Consumption: 23 kL
+Category: MODERATE
+Water Bill: R155.00
+----------------------------------------------------
+Meter Number: M044
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 411 kL
+Current Reading: 442 kL
+Consumption: 31 kL
+Category: MODERATE
+Water Bill: R251.00
+----------------------------------------------------
+Meter Number: M045
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 774 kL
+Current Reading: 777 kL
+Consumption: 3 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M046
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2308 kL
+Current Reading: 2356 kL
+Consumption: 48 kL
+Category: MODERATE
+Water Bill: R455.00
+----------------------------------------------------
+Meter Number: M047
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 2250 kL
+Current Reading: 2264 kL
+Consumption: 14 kL
+Category: LOW
+Water Bill: R68.00
+----------------------------------------------------
+Meter Number: M048
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 3168 kL
+Current Reading: 3258 kL
+Consumption: 90 kL
+Category: HIGH
+Water Bill: R959.00
+----------------------------------------------------
+Meter Number: M049
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 3072 kL
+Current Reading: 3105 kL
+Consumption: 33 kL
+Category: MODERATE
+Water Bill: R275.00
+----------------------------------------------------
+Meter Number: M050
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 925 kL
+Current Reading: 985 kL
+Consumption: 60 kL
+Category: HIGH
+Water Bill: R599.00
+----------------------------------------------------
+Meter Number: M051
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 1562 kL
+Current Reading: 1619 kL
+Consumption: 57 kL
+Category: HIGH
+Water Bill: R563.00
+----------------------------------------------------
+Meter Number: M052
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2052 kL
+Current Reading: 2089 kL
+Consumption: 37 kL
+Category: MODERATE
+Water Bill: R323.00
+----------------------------------------------------
+Meter Number: M053
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3412 kL
+Current Reading: 3433 kL
+Consumption: 21 kL
+Category: MODERATE
+Water Bill: R131.00
+----------------------------------------------------
+Meter Number: M054
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2288 kL
+Current Reading: 2344 kL
+Consumption: 56 kL
+Category: HIGH
+Water Bill: R551.00
+----------------------------------------------------
+Meter Number: M055
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1633 kL
+Current Reading: 1672 kL
+Consumption: 39 kL
+Category: MODERATE
+Water Bill: R347.00
+----------------------------------------------------
+Meter Number: M056
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 3174 kL
+Current Reading: 3179 kL
+Consumption: 5 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M057
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 716 kL
+Current Reading: 742 kL
+Consumption: 26 kL
+Category: MODERATE
+Water Bill: R191.00
+----------------------------------------------------
+Meter Number: M058
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1674 kL
+Current Reading: 1761 kL
+Consumption: 87 kL
+Category: HIGH
+Water Bill: R923.00
+----------------------------------------------------
+Meter Number: M059
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 3480 kL
+Current Reading: 3533 kL
+Consumption: 53 kL
+Category: HIGH
+Water Bill: R515.00
+----------------------------------------------------
+Meter Number: M060
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 814 kL
+Current Reading: 873 kL
+Consumption: 59 kL
+Category: HIGH
+Water Bill: R587.00
+----------------------------------------------------
+Meter Number: M061
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 672 kL
+Current Reading: 731 kL
+Consumption: 59 kL
+Category: HIGH
+Water Bill: R587.00
+----------------------------------------------------
+Meter Number: M062
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2471 kL
+Current Reading: 2528 kL
+Consumption: 57 kL
+Category: HIGH
+Water Bill: R563.00
+----------------------------------------------------
+Meter Number: M063
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3088 kL
+Current Reading: 3090 kL
+Consumption: 2 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M064
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 1117 kL
+Current Reading: 1172 kL
+Consumption: 55 kL
+Category: HIGH
+Water Bill: R539.00
+----------------------------------------------------
+Meter Number: M065
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 3058 kL
+Current Reading: 3093 kL
+Consumption: 35 kL
+Category: MODERATE
+Water Bill: R299.00
+----------------------------------------------------
+Meter Number: M066
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 708 kL
+Current Reading: 718 kL
+Consumption: 10 kL
+Category: LOW
+Water Bill: R34.00
+----------------------------------------------------
+Meter Number: M067
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 917 kL
+Current Reading: 938 kL
+Consumption: 21 kL
+Category: MODERATE
+Water Bill: R131.00
+----------------------------------------------------
+Meter Number: M068
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2161 kL
+Current Reading: 2197 kL
+Consumption: 36 kL
+Category: MODERATE
+Water Bill: R311.00
+----------------------------------------------------
+Meter Number: M069
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2312 kL
+Current Reading: 2326 kL
+Consumption: 14 kL
+Category: LOW
+Water Bill: R68.00
+----------------------------------------------------
+Meter Number: M070
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1230 kL
+Current Reading: 1309 kL
+Consumption: 79 kL
+Category: HIGH
+Water Bill: R827.00
+----------------------------------------------------
+Meter Number: M071
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2323 kL
+Current Reading: 2410 kL
+Consumption: 87 kL
+Category: HIGH
+Water Bill: R923.00
+----------------------------------------------------
+Meter Number: M072
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3721 kL
+Current Reading: 3729 kL
+Consumption: 8 kL
+Category: LOW
+Water Bill: R17.00
+----------------------------------------------------
+Meter Number: M073
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 2156 kL
+Current Reading: 2239 kL
+Consumption: 83 kL
+Category: HIGH
+Water Bill: R875.00
+----------------------------------------------------
+Meter Number: M074
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2996 kL
+Current Reading: 3015 kL
+Consumption: 19 kL
+Category: LOW
+Water Bill: R110.50
+----------------------------------------------------
+Meter Number: M075
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 435 kL
+Current Reading: 484 kL
+Consumption: 49 kL
+Category: MODERATE
+Water Bill: R467.00
+----------------------------------------------------
+Meter Number: M076
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2942 kL
+Current Reading: 3025 kL
+Consumption: 83 kL
+Category: HIGH
+Water Bill: R875.00
+----------------------------------------------------
+Meter Number: M077
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1586 kL
+Current Reading: 1667 kL
+Consumption: 81 kL
+Category: HIGH
+Water Bill: R851.00
+----------------------------------------------------
+Meter Number: M078
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 561 kL
+Current Reading: 633 kL
+Consumption: 72 kL
+Category: HIGH
+Water Bill: R743.00
+----------------------------------------------------
+Meter Number: M079
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2635 kL
+Current Reading: 2710 kL
+Consumption: 75 kL
+Category: HIGH
+Water Bill: R779.00
+----------------------------------------------------
+Meter Number: M080
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1860 kL
+Current Reading: 1892 kL
+Consumption: 32 kL
+Category: MODERATE
+Water Bill: R263.00
+----------------------------------------------------
+Meter Number: M081
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 1262 kL
+Current Reading: 1295 kL
+Consumption: 33 kL
+Category: MODERATE
+Water Bill: R275.00
+----------------------------------------------------
+Meter Number: M082
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2485 kL
+Current Reading: 2525 kL
+Consumption: 40 kL
+Category: MODERATE
+Water Bill: R359.00
+----------------------------------------------------
+Meter Number: M083
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 652 kL
+Current Reading: 655 kL
+Consumption: 3 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M084
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 3572 kL
+Current Reading: 3607 kL
+Consumption: 35 kL
+Category: MODERATE
+Water Bill: R299.00
+----------------------------------------------------
+Meter Number: M085
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 3077 kL
+Current Reading: 3103 kL
+Consumption: 26 kL
+Category: MODERATE
+Water Bill: R191.00
+----------------------------------------------------
+Meter Number: M086
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 662 kL
+Current Reading: 687 kL
+Consumption: 25 kL
+Category: MODERATE
+Water Bill: R179.00
+----------------------------------------------------
+Meter Number: M087
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1603 kL
+Current Reading: 1670 kL
+Consumption: 67 kL
+Category: HIGH
+Water Bill: R683.00
+----------------------------------------------------
+Meter Number: M088
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2308 kL
+Current Reading: 2372 kL
+Consumption: 64 kL
+Category: HIGH
+Water Bill: R647.00
+----------------------------------------------------
+Meter Number: M089
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 956 kL
+Current Reading: 997 kL
+Consumption: 41 kL
+Category: MODERATE
+Water Bill: R371.00
+----------------------------------------------------
+Meter Number: M090
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 3693 kL
+Current Reading: 3758 kL
+Consumption: 65 kL
+Category: HIGH
+Water Bill: R659.00
+----------------------------------------------------
+Meter Number: M091
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 3691 kL
+Current Reading: 3724 kL
+Consumption: 33 kL
+Category: MODERATE
+Water Bill: R275.00
+----------------------------------------------------
+Meter Number: M092
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2702 kL
+Current Reading: 2793 kL
+Consumption: 91 kL
+Category: HIGH
+Water Bill: R971.00
+----------------------------------------------------
+Meter Number: M093
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3369 kL
+Current Reading: 3463 kL
+Consumption: 94 kL
+Category: HIGH
+Water Bill: R1007.00
+----------------------------------------------------
+Meter Number: M094
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 1653 kL
+Current Reading: 1735 kL
+Consumption: 82 kL
+Category: HIGH
+Water Bill: R863.00
+----------------------------------------------------
+Meter Number: M095
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 3455 kL
+Current Reading: 3542 kL
+Consumption: 87 kL
+Category: HIGH
+Water Bill: R923.00
+----------------------------------------------------
+Meter Number: M096
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2565 kL
+Current Reading: 2601 kL
+Consumption: 36 kL
+Category: MODERATE
+Water Bill: R311.00
+----------------------------------------------------
+Meter Number: M097
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3045 kL
+Current Reading: 3109 kL
+Consumption: 64 kL
+Category: HIGH
+Water Bill: R647.00
+----------------------------------------------------
+Meter Number: M098
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2731 kL
+Current Reading: 2785 kL
+Consumption: 54 kL
+Category: HIGH
+Water Bill: R527.00
+----------------------------------------------------
+Meter Number: M099
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 3783 kL
+Current Reading: 3844 kL
+Consumption: 61 kL
+Category: HIGH
+Water Bill: R611.00
+----------------------------------------------------
+Meter Number: M100
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 655 kL
+Current Reading: 683 kL
+Consumption: 28 kL
+Category: MODERATE
+Water Bill: R215.00
+----------------------------------------------------
+Meter Number: M101
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 1032 kL
+Current Reading: 1037 kL
+Consumption: 5 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M102
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2277 kL
+Current Reading: 2291 kL
+Consumption: 14 kL
+Category: LOW
+Water Bill: R68.00
+----------------------------------------------------
+Meter Number: M103
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 2501 kL
+Current Reading: 2576 kL
+Consumption: 75 kL
+Category: HIGH
+Water Bill: R779.00
+----------------------------------------------------
+Meter Number: M104
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 3957 kL
+Current Reading: 3969 kL
+Consumption: 12 kL
+Category: LOW
+Water Bill: R51.00
+----------------------------------------------------
+Meter Number: M105
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1467 kL
+Current Reading: 1558 kL
+Consumption: 91 kL
+Category: HIGH
+Water Bill: R971.00
+----------------------------------------------------
+Meter Number: M106
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2312 kL
+Current Reading: 2401 kL
+Consumption: 89 kL
+Category: HIGH
+Water Bill: R947.00
+----------------------------------------------------
+Meter Number: M107
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1953 kL
+Current Reading: 2040 kL
+Consumption: 87 kL
+Category: HIGH
+Water Bill: R923.00
+----------------------------------------------------
+Meter Number: M108
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1728 kL
+Current Reading: 1770 kL
+Consumption: 42 kL
+Category: MODERATE
+Water Bill: R383.00
+----------------------------------------------------
+Meter Number: M109
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1913 kL
+Current Reading: 1936 kL
+Consumption: 23 kL
+Category: MODERATE
+Water Bill: R155.00
+----------------------------------------------------
+Meter Number: M110
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 2223 kL
+Current Reading: 2265 kL
+Consumption: 42 kL
+Category: MODERATE
+Water Bill: R383.00
+----------------------------------------------------
+Meter Number: M111
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 3349 kL
+Current Reading: 3361 kL
+Consumption: 12 kL
+Category: LOW
+Water Bill: R51.00
+----------------------------------------------------
+Meter Number: M112
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3004 kL
+Current Reading: 3089 kL
+Consumption: 85 kL
+Category: HIGH
+Water Bill: R899.00
+----------------------------------------------------
+Meter Number: M113
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3100 kL
+Current Reading: 3167 kL
+Consumption: 67 kL
+Category: HIGH
+Water Bill: R683.00
+----------------------------------------------------
+Meter Number: M114
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2242 kL
+Current Reading: 2294 kL
+Consumption: 52 kL
+Category: HIGH
+Water Bill: R503.00
+----------------------------------------------------
+Meter Number: M115
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 2928 kL
+Current Reading: 2933 kL
+Consumption: 5 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M116
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 3970 kL
+Current Reading: 4016 kL
+Consumption: 46 kL
+Category: MODERATE
+Water Bill: R431.00
+----------------------------------------------------
+Meter Number: M117
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 783 kL
+Current Reading: 823 kL
+Consumption: 40 kL
+Category: MODERATE
+Water Bill: R359.00
+----------------------------------------------------
+Meter Number: M118
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2189 kL
+Current Reading: 2235 kL
+Consumption: 46 kL
+Category: MODERATE
+Water Bill: R431.00
+----------------------------------------------------
+Meter Number: M119
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2275 kL
+Current Reading: 2350 kL
+Consumption: 75 kL
+Category: HIGH
+Water Bill: R779.00
+----------------------------------------------------
+Meter Number: M120
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 3394 kL
+Current Reading: 3440 kL
+Consumption: 46 kL
+Category: MODERATE
+Water Bill: R431.00
+----------------------------------------------------
+Meter Number: M121
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 584 kL
+Current Reading: 621 kL
+Consumption: 37 kL
+Category: MODERATE
+Water Bill: R323.00
+----------------------------------------------------
+Meter Number: M122
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 1473 kL
+Current Reading: 1508 kL
+Consumption: 35 kL
+Category: MODERATE
+Water Bill: R299.00
+----------------------------------------------------
+Meter Number: M123
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 761 kL
+Current Reading: 789 kL
+Consumption: 28 kL
+Category: MODERATE
+Water Bill: R215.00
+----------------------------------------------------
+Meter Number: M124
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2005 kL
+Current Reading: 2009 kL
+Consumption: 4 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M125
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1097 kL
+Current Reading: 1118 kL
+Consumption: 21 kL
+Category: MODERATE
+Water Bill: R131.00
+----------------------------------------------------
+Meter Number: M126
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2324 kL
+Current Reading: 2408 kL
+Consumption: 84 kL
+Category: HIGH
+Water Bill: R887.00
+----------------------------------------------------
+Meter Number: M127
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3328 kL
+Current Reading: 3398 kL
+Consumption: 70 kL
+Category: HIGH
+Water Bill: R719.00
+----------------------------------------------------
+Meter Number: M128
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 837 kL
+Current Reading: 927 kL
+Consumption: 90 kL
+Category: HIGH
+Water Bill: R959.00
+----------------------------------------------------
+Meter Number: M129
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2843 kL
+Current Reading: 2908 kL
+Consumption: 65 kL
+Category: HIGH
+Water Bill: R659.00
+----------------------------------------------------
+Meter Number: M130
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 772 kL
+Current Reading: 776 kL
+Consumption: 4 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M131
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2806 kL
+Current Reading: 2861 kL
+Consumption: 55 kL
+Category: HIGH
+Water Bill: R539.00
+----------------------------------------------------
+Meter Number: M132
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 591 kL
+Current Reading: 682 kL
+Consumption: 91 kL
+Category: HIGH
+Water Bill: R971.00
+----------------------------------------------------
+Meter Number: M133
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3195 kL
+Current Reading: 3212 kL
+Consumption: 17 kL
+Category: LOW
+Water Bill: R93.50
+----------------------------------------------------
+Meter Number: M134
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2911 kL
+Current Reading: 2952 kL
+Consumption: 41 kL
+Category: MODERATE
+Water Bill: R371.00
+----------------------------------------------------
+Meter Number: M135
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 1404 kL
+Current Reading: 1473 kL
+Consumption: 69 kL
+Category: HIGH
+Water Bill: R707.00
+----------------------------------------------------
+Meter Number: M136
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 3392 kL
+Current Reading: 3461 kL
+Consumption: 69 kL
+Category: HIGH
+Water Bill: R707.00
+----------------------------------------------------
+Meter Number: M137
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3823 kL
+Current Reading: 3827 kL
+Consumption: 4 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M138
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1535 kL
+Current Reading: 1559 kL
+Consumption: 24 kL
+Category: MODERATE
+Water Bill: R167.00
+----------------------------------------------------
+Meter Number: M139
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1007 kL
+Current Reading: 1038 kL
+Consumption: 31 kL
+Category: MODERATE
+Water Bill: R251.00
+----------------------------------------------------
+Meter Number: M140
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1584 kL
+Current Reading: 1599 kL
+Consumption: 15 kL
+Category: LOW
+Water Bill: R76.50
+----------------------------------------------------
+Meter Number: M141
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2814 kL
+Current Reading: 2870 kL
+Consumption: 56 kL
+Category: HIGH
+Water Bill: R551.00
+----------------------------------------------------
+Meter Number: M142
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 925 kL
+Current Reading: 934 kL
+Consumption: 9 kL
+Category: LOW
+Water Bill: R25.50
+----------------------------------------------------
+Meter Number: M143
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 3245 kL
+Current Reading: 3302 kL
+Consumption: 57 kL
+Category: HIGH
+Water Bill: R563.00
+----------------------------------------------------
+Meter Number: M144
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 1672 kL
+Current Reading: 1742 kL
+Consumption: 70 kL
+Category: HIGH
+Water Bill: R719.00
+----------------------------------------------------
+Meter Number: M145
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 2061 kL
+Current Reading: 2135 kL
+Consumption: 74 kL
+Category: HIGH
+Water Bill: R767.00
+----------------------------------------------------
+Meter Number: M146
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 1320 kL
+Current Reading: 1365 kL
+Consumption: 45 kL
+Category: MODERATE
+Water Bill: R419.00
+----------------------------------------------------
+Meter Number: M147
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3426 kL
+Current Reading: 3439 kL
+Consumption: 13 kL
+Category: LOW
+Water Bill: R59.50
+----------------------------------------------------
+Meter Number: M148
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 3172 kL
+Current Reading: 3202 kL
+Consumption: 30 kL
+Category: MODERATE
+Water Bill: R239.00
+----------------------------------------------------
+Meter Number: M149
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1458 kL
+Current Reading: 1475 kL
+Consumption: 17 kL
+Category: LOW
+Water Bill: R93.50
+----------------------------------------------------
+Meter Number: M150
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1818 kL
+Current Reading: 1876 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M151
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2689 kL
+Current Reading: 2717 kL
+Consumption: 28 kL
+Category: MODERATE
+Water Bill: R215.00
+----------------------------------------------------
+Meter Number: M152
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2673 kL
+Current Reading: 2730 kL
+Consumption: 57 kL
+Category: HIGH
+Water Bill: R563.00
+----------------------------------------------------
+Meter Number: M153
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 1645 kL
+Current Reading: 1652 kL
+Consumption: 7 kL
+Category: LOW
+Water Bill: R8.50
+----------------------------------------------------
+Meter Number: M154
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2789 kL
+Current Reading: 2845 kL
+Consumption: 56 kL
+Category: HIGH
+Water Bill: R551.00
+----------------------------------------------------
+Meter Number: M155
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 905 kL
+Current Reading: 929 kL
+Consumption: 24 kL
+Category: MODERATE
+Water Bill: R167.00
+----------------------------------------------------
+Meter Number: M156
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 2917 kL
+Current Reading: 2925 kL
+Consumption: 8 kL
+Category: LOW
+Water Bill: R17.00
+----------------------------------------------------
+Meter Number: M157
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 2420 kL
+Current Reading: 2436 kL
+Consumption: 16 kL
+Category: LOW
+Water Bill: R85.00
+----------------------------------------------------
+Meter Number: M158
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 1983 kL
+Current Reading: 2049 kL
+Consumption: 66 kL
+Category: HIGH
+Water Bill: R671.00
+----------------------------------------------------
+Meter Number: M159
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1550 kL
+Current Reading: 1612 kL
+Consumption: 62 kL
+Category: HIGH
+Water Bill: R623.00
+----------------------------------------------------
+Meter Number: M160
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1834 kL
+Current Reading: 1891 kL
+Consumption: 57 kL
+Category: HIGH
+Water Bill: R563.00
+----------------------------------------------------
+Meter Number: M161
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 603 kL
+Current Reading: 670 kL
+Consumption: 67 kL
+Category: HIGH
+Water Bill: R683.00
+----------------------------------------------------
+Meter Number: M162
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2143 kL
+Current Reading: 2146 kL
+Consumption: 3 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M163
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 2760 kL
+Current Reading: 2788 kL
+Consumption: 28 kL
+Category: MODERATE
+Water Bill: R215.00
+----------------------------------------------------
+Meter Number: M164
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 3108 kL
+Current Reading: 3147 kL
+Consumption: 39 kL
+Category: MODERATE
+Water Bill: R347.00
+----------------------------------------------------
+Meter Number: M165
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 2680 kL
+Current Reading: 2711 kL
+Consumption: 31 kL
+Category: MODERATE
+Water Bill: R251.00
+----------------------------------------------------
+Meter Number: M166
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 821 kL
+Current Reading: 872 kL
+Consumption: 51 kL
+Category: HIGH
+Water Bill: R491.00
+----------------------------------------------------
+Meter Number: M167
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 2108 kL
+Current Reading: 2189 kL
+Consumption: 81 kL
+Category: HIGH
+Water Bill: R851.00
+----------------------------------------------------
+Meter Number: M168
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 958 kL
+Current Reading: 1046 kL
+Consumption: 88 kL
+Category: HIGH
+Water Bill: R935.00
+----------------------------------------------------
+Meter Number: M169
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2587 kL
+Current Reading: 2616 kL
+Consumption: 29 kL
+Category: MODERATE
+Water Bill: R227.00
+----------------------------------------------------
+Meter Number: M170
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1039 kL
+Current Reading: 1097 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M171
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 1162 kL
+Current Reading: 1253 kL
+Consumption: 91 kL
+Category: HIGH
+Water Bill: R971.00
+----------------------------------------------------
+Meter Number: M172
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 2890 kL
+Current Reading: 2951 kL
+Consumption: 61 kL
+Category: HIGH
+Water Bill: R611.00
+----------------------------------------------------
+Meter Number: M173
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 752 kL
+Current Reading: 787 kL
+Consumption: 35 kL
+Category: MODERATE
+Water Bill: R299.00
+----------------------------------------------------
+Meter Number: M174
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 3499 kL
+Current Reading: 3550 kL
+Consumption: 51 kL
+Category: HIGH
+Water Bill: R491.00
+----------------------------------------------------
+Meter Number: M175
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 2197 kL
+Current Reading: 2272 kL
+Consumption: 75 kL
+Category: HIGH
+Water Bill: R779.00
+----------------------------------------------------
+Meter Number: M176
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 663 kL
+Current Reading: 736 kL
+Consumption: 73 kL
+Category: HIGH
+Water Bill: R755.00
+----------------------------------------------------
+Meter Number: M177
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3160 kL
+Current Reading: 3160 kL
+Consumption: 0 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M178
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 3424 kL
+Current Reading: 3454 kL
+Consumption: 30 kL
+Category: MODERATE
+Water Bill: R239.00
+----------------------------------------------------
+Meter Number: M179
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 3846 kL
+Current Reading: 3856 kL
+Consumption: 10 kL
+Category: LOW
+Water Bill: R34.00
+----------------------------------------------------
+Meter Number: M180
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1511 kL
+Current Reading: 1542 kL
+Consumption: 31 kL
+Category: MODERATE
+Water Bill: R251.00
+----------------------------------------------------
+Meter Number: M181
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2391 kL
+Current Reading: 2411 kL
+Consumption: 20 kL
+Category: LOW
+Water Bill: R119.00
+----------------------------------------------------
+Meter Number: M182
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 3436 kL
+Current Reading: 3502 kL
+Consumption: 66 kL
+Category: HIGH
+Water Bill: R671.00
+----------------------------------------------------
+Meter Number: M183
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 2025 kL
+Current Reading: 2058 kL
+Consumption: 33 kL
+Category: MODERATE
+Water Bill: R275.00
+----------------------------------------------------
+Meter Number: M184
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2303 kL
+Current Reading: 2357 kL
+Consumption: 54 kL
+Category: HIGH
+Water Bill: R527.00
+----------------------------------------------------
+Meter Number: M185
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 3694 kL
+Current Reading: 3696 kL
+Consumption: 2 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M186
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 971 kL
+Current Reading: 983 kL
+Consumption: 12 kL
+Category: LOW
+Water Bill: R51.00
+----------------------------------------------------
+Meter Number: M187
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1107 kL
+Current Reading: 1161 kL
+Consumption: 54 kL
+Category: HIGH
+Water Bill: R527.00
+----------------------------------------------------
+Meter Number: M188
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 3709 kL
+Current Reading: 3711 kL
+Consumption: 2 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M189
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 1501 kL
+Current Reading: 1579 kL
+Consumption: 78 kL
+Category: HIGH
+Water Bill: R815.00
+----------------------------------------------------
+Meter Number: M190
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 3612 kL
+Current Reading: 3674 kL
+Consumption: 62 kL
+Category: HIGH
+Water Bill: R623.00
+----------------------------------------------------
+Meter Number: M191
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 2850 kL
+Current Reading: 2892 kL
+Consumption: 42 kL
+Category: MODERATE
+Water Bill: R383.00
+----------------------------------------------------
+Meter Number: M192
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 1420 kL
+Current Reading: 1459 kL
+Consumption: 39 kL
+Category: MODERATE
+Water Bill: R347.00
+----------------------------------------------------
+Meter Number: M193
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 1138 kL
+Current Reading: 1147 kL
+Consumption: 9 kL
+Category: LOW
+Water Bill: R25.50
+----------------------------------------------------
+Meter Number: M194
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 2629 kL
+Current Reading: 2667 kL
+Consumption: 38 kL
+Category: MODERATE
+Water Bill: R335.00
+----------------------------------------------------
+Meter Number: M195
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 506 kL
+Current Reading: 521 kL
+Consumption: 15 kL
+Category: LOW
+Water Bill: R76.50
+----------------------------------------------------
+Meter Number: M196
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 696 kL
+Current Reading: 702 kL
+Consumption: 6 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M197
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 3133 kL
+Current Reading: 3144 kL
+Consumption: 11 kL
+Category: LOW
+Water Bill: R42.50
+----------------------------------------------------
+Meter Number: M198
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 2587 kL
+Current Reading: 2645 kL
+Consumption: 58 kL
+Category: HIGH
+Water Bill: R575.00
+----------------------------------------------------
+Meter Number: M199
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 658 kL
+Current Reading: 662 kL
+Consumption: 4 kL
+Category: LOW
+Water Bill: R0.00
+----------------------------------------------------
+Meter Number: M200
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 783 kL
+Current Reading: 831 kL
+Consumption: 48 kL
+Category: MODERATE
+Water Bill: R455.00
+----------------------------------------------------
+Meter Number: M201
+Household Name: Lerato Molefe
+Area: Soshanguve
+Previous Reading: 3219 kL
+Current Reading: 3281 kL
+Consumption: 62 kL
+Category: HIGH
+Water Bill: R623.00
+----------------------------------------------------
+Meter Number: M202
+Household Name: Nomsa Mabena
+Area: Atteridgeville
+Previous Reading: 1671 kL
+Current Reading: 1718 kL
+Consumption: 47 kL
+Category: MODERATE
+Water Bill: R443.00
+----------------------------------------------------
+Meter Number: M203
+Household Name: Peter Mthembu
+Area: Ga-Rankuwa
+Previous Reading: 1778 kL
+Current Reading: 1813 kL
+Consumption: 35 kL
+Category: MODERATE
+Water Bill: R299.00
+----------------------------------------------------
+Meter Number: M204
+Household Name: Ayanda Dlamini
+Area: Hammanskraal
+Previous Reading: 1008 kL
+Current Reading: 1023 kL
+Consumption: 15 kL
+Category: LOW
+Water Bill: R76.50
+----------------------------------------------------
+Meter Number: M205
+Household Name: Sipho Mahlangu
+Area: Mamelodi
+Previous Reading: 2894 kL
+Current Reading: 2901 kL
+Consumption: 7 kL
+Category: LOW
+Water Bill: R8.50
+----------------------------------------------------
+Meter Number: M206
+Household Name: Naledi Masemola
+Area: Soshanguve
+Previous Reading: 578 kL
+Current Reading: 624 kL
+Consumption: 46 kL
+Category: MODERATE
+Water Bill: R431.00
+----------------------------------------------------
+Meter Number: M207
+Household Name: Kabelo Nkosi
+Area: Atteridgeville
+Previous Reading: 1136 kL
+Current Reading: 1150 kL
+Consumption: 14 kL
+Category: LOW
+Water Bill: R68.00
+----------------------------------------------------
+Meter Number: M208
+Household Name: Palesa Maseko
+Area: Ga-Rankuwa
+Previous Reading: 3020 kL
+Current Reading: 3063 kL
+Consumption: 43 kL
+Category: MODERATE
+Water Bill: R395.00
+----------------------------------------------------
+Meter Number: M209
+Household Name: Tshepo Ndlovu
+Area: Hammanskraal
+Previous Reading: 2402 kL
+Current Reading: 2447 kL
+Consumption: 45 kL
+Category: MODERATE
+Water Bill: R419.00
+----------------------------------------------------
+Meter Number: M210
+Household Name: Thabo Mokoena
+Area: Mamelodi
+Previous Reading: 1432 kL
+Current Reading: 1523 kL
+Consumption: 91 kL
+Category: HIGH
+Water Bill: R971.00
+----------------------------------------------------
+
+TOP FIVE HIGHEST-CONSUMING HOUSEHOLDS
+----------------------------------------------------
+1. Peter Mthembu (M093) - 94 kL
+2. Palesa Maseko (M018) - 93 kL
+3. Thabo Mokoena (M030) - 93 kL
+4. Nomsa Mabena (M092) - 91 kL
+5. Sipho Mahlangu (M105) - 91 kL
+
+SUMMARY
+----------------------------------------------------
+Accepted households: 210
+Rejected records: 10
+Total water consumption: 9426 kL
+Total water billing: R89932.00
+====================================================
